@@ -29,3 +29,7 @@ git-chronos init          # creates ~/.git-chronos.toml
 # edit developer.email in the config to match your Git author email
 git-chronos analyze /path/to/repo --export both
 ```
+
+---
+
+*Enjoying Git-Chronos? A star on the [repository](https://github.com/KokosP/git-chronos) helps other freelancers find it.*

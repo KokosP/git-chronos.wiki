@@ -31,3 +31,7 @@ describes what to build, where to look, and the acceptance criteria.
 - A maintainer will review; expect friendly, concrete feedback.
 - PRs from first-time contributors need one workflow approval before CI
   runs — that's a GitHub anti-abuse gate, not a rejection.
+
+---
+
+*Enjoying Git-Chronos? A star on the [repository](https://github.com/KokosP/git-chronos) helps other freelancers find it.*
